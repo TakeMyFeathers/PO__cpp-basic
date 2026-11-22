@@ -1,0 +1,32 @@
+#include "Complex.h"
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+Complex::Complex(double re, double im)
+{
+  cout<<"Konstruktor ";
+  wypisz(cout);
+  this->re = re;
+}
+Complex::~Complex(void)
+{
+  cout<<"Destruktor ";
+  wypisz(cout);
+}
+double Complex::modul()
+{
+  return std::sqrt(re*re+im*im);
+}
+
+Complex Complex::operator+(Complex& right){
+  return Complex(this->re+right.re, this->im+right.im);
+}
+
+std::ostream & operator<<(std::ostream &out, Complex &l)
+{
+  out<<"liczba zespolona: " << l.re;
+  char sign = l.im>=0?'+':'-';
+  out<<sign<<l.im<<'i'<<'\n';
+  return out;
+}
