@@ -8,6 +8,7 @@ Complex::Complex(double re, double im)
   cout<<"Konstruktor ";
   wypisz(cout);
   this->re = re;
+  this->im = im;
 }
 Complex::~Complex(void)
 {

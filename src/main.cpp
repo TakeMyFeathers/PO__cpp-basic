@@ -2,7 +2,7 @@
 #include "Liczba.h"
 #include "Wartosc_Liczbowa.h"
 
-using namescpace std;
+using namespace std;
 
 // TODO: Stwórz przykładowy fragment kodu pokazujący różnicę pomiędzy
 // przeciążaniem (ang. overloading) a nadpisywaniem (ang. overriding)
