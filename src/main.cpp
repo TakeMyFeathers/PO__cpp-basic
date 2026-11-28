@@ -1,13 +1,9 @@
+#include <iomanip>
 #include "Complex.h"
 #include "Liczba.h"
 #include "Wartosc_Liczbowa.h"
 
 using namespace std;
-
-// TODO: Stwórz przykładowy fragment kodu pokazujący różnicę pomiędzy
-// przeciążaniem (ang. overloading) a nadpisywaniem (ang. overriding)
-// funkcji/metod.
-// https://stackoverflow.com/questions/12374399/what-is-the-difference-between-method-overloading-and-overriding
 
 int main() {
     Wartosc_Liczbowa *liczby[10];
@@ -16,12 +12,12 @@ int main() {
     Liczba *a2 = new Liczba(-67);
 
     Liczba lsum = a1 + (*a2);
-    cout << "Suma liczb rzeczywitych wynosi " << " i ma moduł "<< lsum.modul() << '\n';
+    cout << "Suma: " << lsum << " i ma moduł "<< lsum.modul() << '\n';
     cout << *a2 << " ma moduł równy " << a2->modul() << '\n';
 
     Complex b1;
-    Complex b2 = Complex(3, 5);
-    Complex *b3 = new Complex(1, 2);
+    Complex b2 = Complex(10, 52);
+    Complex *b3 = new Complex(13, 25);
 
     Complex csum = b1 + b2 + (*b3);
     double mc = csum.modul();

@@ -50,7 +50,9 @@ public:
 };
 
 int main() {
-    PlayerInventory inventory;
+    PlayerInventory playerInventory;
+
+    Inventory& inventory = playerInventory;
 
     Item sword("Iron Sword", 8.0);
     Item armor("Heavy Armor", 30.0);
@@ -60,7 +62,7 @@ int main() {
     inventory.addItem(armor);
     inventory.addItem(dragonEgg);
 
-    inventory.addItem(sword, true);
+    playerInventory.addItem(sword, true);
 
     return 0;
 }

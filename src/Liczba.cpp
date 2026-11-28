@@ -1,3 +1,4 @@
+#include <iomanip>
 #include "Liczba.h"
 #include <iostream>
 using namespace std;
@@ -16,6 +17,6 @@ double Liczba::modul()
 }
 std::ostream & operator<<(std::ostream &out, Liczba &l)
 {
-  out<<"Liczba rzeczywista: " << l.re<<"\n";
+  out<<fixed<<setprecision(2)<<"Liczba rzeczywista: " << l.re<<"\n";
   return out;
 }

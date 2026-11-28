@@ -1,3 +1,4 @@
+#include <iomanip>
 #include "Complex.h"
 #include <iostream>
 #include <cmath>
@@ -28,6 +29,6 @@ std::ostream & operator<<(std::ostream &out, Complex &l)
 {
   out<<"liczba zespolona: " << l.re;
   char sign = l.im>=0?'+':'-';
-  out<<sign<<l.im<<'i'<<'\n';
+  out<<fixed<<setprecision(2)<<sign<<l.im<<'i'<<'\n';
   return out;
 }
